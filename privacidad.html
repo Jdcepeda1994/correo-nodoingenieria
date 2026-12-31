@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de privacidad — Auditoría HRD - Correo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c81;
+      --code-bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem 2rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: var(--accent);
+    }
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.125rem;
+      line-height: 1.35;
+      color: var(--text);
+    }
+    p, li {
+      margin: 0.5rem 0;
+    }
+    ul {
+      padding-left: 1.25rem;
+      margin: 0.5rem 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--code-bg);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de privacidad — Auditoría HRD - Correo</h1>
+    <p class="meta"><strong>Última actualización:</strong> 30 de diciembre de 2026</p>
+
+    <h2>1. Quién es el responsable de esta aplicación</h2>
+    <p>Auditoría HRD - Correo es operada por NODO INGENIERIA S.A.S (Nodo Ingeniería), NIT 902056432-1, con domicilio en Duitama, Colombia, que presta al Hospital Regional de Duitama (el «Hospital») un sistema de auditoría de cuentas hospitalarias. Contacto: <a href="mailto:julian.cepeda@nodoingenieria.tech">julian.cepeda@nodoingenieria.tech</a>.</p>
+
+    <h2>2. Qué hace la aplicación</h2>
+    <p>La aplicación envía correos electrónicos de notificación del sistema de auditoría desde un buzón institucional del Hospital, con autorización de quien administra ese buzón. No es un servicio para el público general.</p>
+
+    <h2>3. Qué permiso de Google se usa</h2>
+    <p>Se usa únicamente el permiso <code>https://www.googleapis.com/auth/gmail.send</code>, que solo permite <strong>enviar</strong> mensajes. La aplicación no lee, busca, lista, modifica ni elimina correos, ni accede a contactos u otros datos de la cuenta de Google.</p>
+
+    <h2>4. Qué información se trata</h2>
+    <ul>
+      <li><strong>Credencial de autorización.</strong> Para poder enviar, la aplicación guarda un token de autorización de Google (token de actualización) del buzón autorizado. No guarda la contraseña de la cuenta de Google.</li>
+      <li><strong>Contenido de los correos que se envían.</strong> Son mensajes y archivos adjuntos que genera el sistema de auditoría del Hospital. Pueden incluir información administrativa y clínica necesaria para auditar las cuentas hospitalarias. Esa información pertenece al Hospital, y se trata por cuenta del Hospital conforme al contrato entre las partes y a la normativa colombiana de protección de datos personales (Ley 1581 de 2012 y sus decretos reglamentarios).</li>
+      <li><strong>Registros técnicos.</strong> El sistema conserva registros de envío (fecha, destinatario, resultado) para dar trazabilidad y resolver fallos. No se guarda el contenido de los correos en esos registros técnicos.</li>
+    </ul>
+
+    <h2>5. Para qué se usa</h2>
+    <p>Únicamente para enviar los correos de notificación del sistema de auditoría del Hospital. No se usa para publicidad, perfilamiento, venta ni ninguna otra finalidad.</p>
+
+    <h2>6. Con quién se comparte</h2>
+    <p>No se vende ni se cede a terceros. Los correos llegan solo a los destinatarios definidos por el Hospital para el proceso de auditoría. El token de autorización se almacena en un servicio de gestión de secretos de Google Cloud (región São Paulo) y solo lo puede usar el servicio de envío de la aplicación.</p>
+
+    <h2>7. Uso de datos de Google</h2>
+    <p>El uso y la transferencia a cualquier otra aplicación de la información que se reciba de las API de Google se ajustará a la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.</p>
+
+    <h2>8. Seguridad</h2>
+    <p>El token se guarda cifrado en un gestor de secretos, con acceso restringido. El acceso a la aplicación está protegido y el envío de correos usa conexiones cifradas.</p>
+
+    <h2>9. Conservación y eliminación</h2>
+    <p>El token se conserva mientras dure el servicio. Se elimina cuando termine el servicio, cuando el Hospital lo solicite o cuando se revoque el acceso.</p>
+
+    <h2>10. Cómo retirar el acceso</h2>
+    <p>El titular del buzón o el administrador de Google Workspace del Hospital puede retirar el acceso en cualquier momento desde la configuración de seguridad de la cuenta de Google. También puede pedirlo por escrito a <a href="mailto:julian.cepeda@nodoingenieria.tech">julian.cepeda@nodoingenieria.tech</a>, y se eliminará el token.</p>
+
+    <h2>11. Derechos de los titulares de datos</h2>
+    <p>Los titulares de datos personales pueden ejercer sus derechos de conocer, actualizar, rectificar y suprimir sus datos, y revocar la autorización, ante el Hospital como responsable de la información clínica, y ante NODO INGENIERIA S.A.S en lo que le corresponda como encargado, escribiendo a <a href="mailto:julian.cepeda@nodoingenieria.tech">julian.cepeda@nodoingenieria.tech</a>.</p>
+
+    <h2>12. Cambios</h2>
+    <p>Si esta política cambia, se publicará la versión nueva en esta misma dirección con su fecha de actualización.</p>
+  </main>
+</body>
+</html>

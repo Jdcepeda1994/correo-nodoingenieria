@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auditoría HRD - Correo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c81;
+      --code-bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem 2rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: var(--accent);
+    }
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.125rem;
+      line-height: 1.35;
+      color: var(--text);
+    }
+    p, li {
+      margin: 0.5rem 0;
+    }
+    ul {
+      padding-left: 1.25rem;
+      margin: 0.5rem 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--code-bg);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Auditoría HRD - Correo</h1>
+
+    <h2>Qué es</h2>
+    <p>Auditoría HRD - Correo es un componente del sistema de auditoría de cuentas hospitalarias que NODO INGENIERIA S.A.S (Nodo Ingeniería) presta al Hospital Regional de Duitama. Su única función es enviar, desde el buzón institucional del hospital, los correos de notificación que genera ese sistema: avisos a las áreas que intervienen en la auditoría de una cuenta, informes y archivos adjuntos asociados.</p>
+
+    <h2>Qué permiso solicita y para qué</h2>
+    <p>La aplicación solicita un único permiso de Google: <strong>enviar correo electrónico en nombre del buzón autorizado</strong> (<code>gmail.send</code>).</p>
+    <p>Con ese permiso la aplicación <strong>solo puede enviar mensajes</strong>. No puede leer, buscar, listar, modificar ni borrar correos del buzón, y no accede a contactos, calendario ni a ningún otro servicio de Google.</p>
+
+    <h2>Quién la usa</h2>
+    <p>No es una aplicación pública ni de consumo. Está autorizada para un único buzón institucional del Hospital Regional de Duitama, y la autorización la concede una persona designada por el hospital. Los usuarios del sistema de auditoría no inician sesión con Google en esta aplicación.</p>
+
+    <h2>Cómo se revoca</h2>
+    <p>El titular del buzón o el administrador de Google Workspace del hospital pueden retirar el acceso en cualquier momento desde la configuración de seguridad de la cuenta de Google (accesos de aplicaciones de terceros). Al retirarlo, la aplicación deja de poder enviar correos.</p>
+
+    <h2>Política de privacidad</h2>
+    <p>Consulte la <a href="https://correo.nodoingenieria.tech/privacidad">Política de privacidad de Auditoría HRD - Correo</a>.</p>
+
+    <footer>
+      <h2>Contacto</h2>
+      <p>NODO INGENIERIA S.A.S · NIT 902056432-1 · Duitama, Colombia<br />
+      Correo: <a href="mailto:julian.cepeda@nodoingenieria.tech">julian.cepeda@nodoingenieria.tech</a></p>
+    </footer>
+  </main>
+</body>
+</html>
